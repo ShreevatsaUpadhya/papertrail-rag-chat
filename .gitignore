@@ -1,0 +1,13 @@
+node_modules/
+.next/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+apps/api/data/*
+!apps/api/data/.gitkeep
+*.log
+*.mp4
+!outputs/papertrail-demo.mp4
+/work/
