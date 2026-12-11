@@ -10,4 +10,5 @@ apps/api/data/*
 *.log
 *.mp4
 !outputs/papertrail-demo.mp4
+outputs/*.zip
 /work/
